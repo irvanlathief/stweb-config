@@ -1,0 +1,80 @@
+# Social Media Post Templates
+
+## Twitter/X Format (280 chars max)
+
+{{title}}
+
+{{excerpt_short}}
+
+Read more: {{short_url}}
+
+{{hashtags}}
+
+---
+
+## LinkedIn Format (700-1300 chars optimal)
+
+{{title}}
+
+{{excerpt_long}}
+
+Key takeaways:
+• {{takeaway_1}}
+• {{takeaway_2}}
+• {{takeaway_3}}
+
+Read the full article: {{url}}
+
+{{hashtags}}
+
+---
+
+## Thread Format (Twitter)
+
+1/ {{hook}}
+
+2/ {{context}}
+
+3/ {{main_point_1}}
+
+4/ {{main_point_2}}
+
+5/ {{main_point_3}}
+
+6/ {{conclusion}}
+
+Full article: {{url}}
+
+---
+
+## Instagram Caption (2200 chars max)
+
+{{title}}
+
+{{excerpt_medium}}
+
+Double tap if you agree! 💡
+
+Link in bio to read more.
+
+{{hashtags}}
+
+---
+
+## Template Variables
+
+Available placeholders:
+- {{title}} - Article headline
+- {{excerpt_short}} - 100 char summary
+- {{excerpt_medium}} - 300 char summary
+- {{excerpt_long}} - 500 char summary
+- {{hook}} - Attention-grabbing opener
+- {{context}} - Background/setup
+- {{main_point_1/2/3}} - Key insights
+- {{conclusion}} - Wrap-up
+- {{takeaway_1/2/3}} - Bullet points
+- {{url}} - Full article URL
+- {{short_url}} - Shortened URL
+- {{hashtags}} - Relevant hashtags
+- {{author}} - Content author
+- {{author_handle}} - Social media handle
