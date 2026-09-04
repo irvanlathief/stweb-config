@@ -1,0 +1,33 @@
+{
+  "notion": {
+    "database_id": null,
+    "status_field": "Status",
+    "statuses": {
+      "draft": "draft",
+      "review": "review",
+      "approved": "approved",
+      "ready": "distribution-ready"
+    }
+  },
+  "quality": {
+    "min_score": 7,
+    "require_humanizer_pass": true
+  },
+  "channels": [
+    "email",
+    "blog",
+    "twitter",
+    "linkedin"
+  ],
+  "templates_dir": "./templates",
+  "logging": {
+    "level": "INFO",
+    "retention_days": 30
+  },
+  "automation": {
+    "cron_schedule": "0 9 * * *",
+    "timezone": "UTC",
+    "retry_attempts": 3,
+    "retry_delay_seconds": 60
+  }
+}
